@@ -146,7 +146,7 @@ in {
       # rocq
       rocq-core
       rocqPackages.stdlib
-      coqPackages.coq-lsp
+      rocqPackages_9_1.coq-lsp
 
       # nvim build dependencies
       # CLI to build latex
