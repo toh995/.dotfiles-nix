@@ -27,7 +27,7 @@ in {
 
     # Set some default env vars
     home.sessionVariables = {
-      BROWSER = "brave";
+      BROWSER = "brave-origin";
       EDITOR = "nvim";
       MANPAGER = "less";
       PAGER = "less";
@@ -54,7 +54,7 @@ in {
     home.packages = with pkgs; [
       # GUI programs
       alacritty
-      brave
+      brave-origin
       dunst
       (lib.hiPrio firefox)
       flameshot

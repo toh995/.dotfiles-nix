@@ -125,7 +125,7 @@ ALACRITTY_CFG = (
 keys = [
     # Open default apps
     Key([ALT], RETURN, lazy.spawn(f"alacritty --config-file {ALACRITTY_CFG}")),
-    Key([ALT], "b", lazy.spawn("brave")),
+    Key([ALT], "b", lazy.spawn("brave-origin --password-store=basic")),
     # Key([ALT], SPACE, lazy.spawn(f"rofi -show-icons -show drun -config {ROFI_CFG}")),
     Key([ALT], SPACE, lazy.spawn("rofi -show-icons -show drun")),
     # Close current window
